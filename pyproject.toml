@@ -1,0 +1,19 @@
+[project]
+name = "trackermap"
+version = "0.1.0"
+description = "Compares the outside companies a website contacts with the ones its privacy policy names."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{ name = "Ahmad Kashif" }]
+dependencies = []
+
+[project.scripts]
+trackermap = "trackermap.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

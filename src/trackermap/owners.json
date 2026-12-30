@@ -1,0 +1,761 @@
+[
+ {
+  "owner": "Google",
+  "job": "ads and analytics",
+  "domains": [
+   "google-analytics.com",
+   "googletagmanager.com",
+   "doubleclick.net",
+   "googlesyndication.com",
+   "google.com"
+  ],
+  "words": [
+   "Google",
+   "YouTube",
+   "Youtube",
+   "DoubleClick",
+   "Doubleclick",
+   "AdSense",
+   "AdMob"
+  ],
+  "ids": [
+   "google_tag",
+   "google_analytics",
+   "doubleclick",
+   "google",
+   "google_syndication",
+   "google_adservices",
+   "google_signals",
+   "youtube"
+  ],
+  "page": "https://developers.google.com/tag-platform/security/guides/csp",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "Google",
+  "job": "site parts",
+  "domains": [
+   "googleapis.com",
+   "gstatic.com"
+  ],
+  "words": [
+   "Google",
+   "reCAPTCHA"
+  ],
+  "ids": [
+   "gstatic",
+   "google_fonts",
+   "googleapis.com",
+   "google_accounts",
+   "google_maps",
+   "google_recaptcha",
+   "google_play_services",
+   "google_users",
+   "google_photos",
+   "google_csp"
+  ],
+  "page": "https://developers.google.com/tag-platform/security/guides/csp",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "Meta (Facebook)",
+  "job": "ads and analytics",
+  "domains": [
+   "facebook.net",
+   "facebook.com"
+  ],
+  "words": [
+   "Facebook",
+   "Instagram",
+   "Meta Platforms",
+   "Meta Pixel",
+   "Meta",
+   "WhatsApp"
+  ],
+  "ids": [
+   "facebook",
+   "facebook_cdn",
+   "facebook_graph"
+  ],
+  "page": "https://developers.facebook.com/docs/meta-pixel/get-started",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "Microsoft",
+  "job": "ads and analytics",
+  "domains": [
+   "clarity.ms",
+   "bing.com"
+  ],
+  "words": [
+   "Microsoft",
+   "Bing"
+  ],
+  "ids": [
+   "bing_ads",
+   "microsoft_clarity"
+  ],
+  "page": "https://learn.microsoft.com/en-us/clarity/setup-and-installation/clarity-csp",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "LinkedIn (Microsoft)",
+  "job": "ads and analytics",
+  "domains": [
+   "licdn.com",
+   "linkedin.com"
+  ],
+  "words": [
+   "LinkedIn",
+   "Linkedin"
+  ],
+  "ids": [
+   "linkedin_ads",
+   "linkedin_analytics"
+  ],
+  "page": "https://www.linkedin.com/legal/privacy-policy",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "Amazon",
+  "job": "site parts",
+  "domains": [
+   "cloudfront.net"
+  ],
+  "words": [
+   "Amazon",
+   "AWS",
+   "CloudFront"
+  ],
+  "ids": [
+   "amazon_web_services",
+   "amazon_cloudfront",
+   "amazon_cdn"
+  ],
+  "page": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "Amazon",
+  "job": "ads and analytics",
+  "domains": [
+   "amazon.com"
+  ],
+  "words": [
+   "Amazon"
+  ],
+  "ids": [
+   "amazon_adsystem",
+   "amazon_metrics"
+  ],
+  "page": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "Adobe",
+  "job": "ads and analytics",
+  "domains": [
+   "demdex.net",
+   "omtrdc.net",
+   "adobedtm.com",
+   "everesttech.net"
+  ],
+  "words": [
+   "Adobe",
+   "Omniture",
+   "Marketo"
+  ],
+  "ids": [
+   "adobe_audience_manager",
+   "adobe_experience_cloud",
+   "adobe_dynamic_tag_management",
+   "marketo"
+  ],
+  "page": "https://experienceleague.adobe.com/en/docs/id-service/using/reference/csp",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "Cloudflare",
+  "job": "site parts",
+  "domains": [
+   "cloudflare.com"
+  ],
+  "words": [
+   "Cloudflare",
+   "CloudFlare"
+  ],
+  "ids": [
+   "cloudflare",
+   "cloudflare_insights"
+  ],
+  "page": "https://developers.cloudflare.com/web-analytics/about/",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "OneTrust",
+  "job": "cookie banner",
+  "domains": [
+   "onetrust.com",
+   "cookielaw.org"
+  ],
+  "words": [
+   "OneTrust",
+   "Onetrust"
+  ],
+  "ids": [
+   "onetrust"
+  ],
+  "page": "https://developer.onetrust.com/onetrust/docs/content-security-policy",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "Sentry",
+  "job": "error reports",
+  "domains": [
+   "sentry.io",
+   "sentry-cdn.com"
+  ],
+  "words": [
+   "Sentry",
+   "Functional Software"
+  ],
+  "ids": [
+   "sentry"
+  ],
+  "page": "https://docs.sentry.io/platforms/javascript/install/loader/",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "Datadog",
+  "job": "error reports",
+  "domains": [
+   "datadoghq.com"
+  ],
+  "words": [
+   "Datadog",
+   "DataDog"
+  ],
+  "ids": [
+   "datadog"
+  ],
+  "page": "https://docs.datadoghq.com/real_user_monitoring/guide/proxy-rum-data/",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "New Relic",
+  "job": "error reports",
+  "domains": [
+   "newrelic.com",
+   "nr-data.net"
+  ],
+  "words": [
+   "New Relic",
+   "NewRelic"
+  ],
+  "ids": [
+   "new_relic"
+  ],
+  "page": "https://docs.newrelic.com/docs/new-relic-solutions/get-started/networks/",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "Bugsnag (SmartBear)",
+  "job": "error reports",
+  "domains": [
+   "bugsnag.com"
+  ],
+  "words": [
+   "Bugsnag",
+   "BugSnag",
+   "SmartBear"
+  ],
+  "ids": [
+   "bugsnag"
+  ],
+  "page": "https://docs.bugsnag.com/platforms/javascript/",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "Akamai",
+  "job": "error reports",
+  "domains": [
+   "go-mpulse.net"
+  ],
+  "words": [
+   "Akamai",
+   "mPulse"
+  ],
+  "ids": [
+   "soasta_mpulse",
+   "akamai_technologies"
+  ],
+  "page": "https://techdocs.akamai.com/mpulse/docs/welcome-to-mpulse",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "Criteo",
+  "job": "ads and analytics",
+  "domains": [
+   "criteo.com"
+  ],
+  "words": [
+   "Criteo",
+   "CRITEO",
+   "Crit\u00e9o"
+  ],
+  "ids": [
+   "criteo"
+  ],
+  "page": "https://www.criteo.com/privacy/",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "The Trade Desk",
+  "job": "ads and analytics",
+  "domains": [
+   "adsrvr.org",
+   "thetradedesk.com"
+  ],
+  "words": [
+   "Trade Desk",
+   "TradeDesk",
+   "TheTradeDesk"
+  ],
+  "ids": [
+   "tradedesk"
+  ],
+  "page": "https://www.thetradedesk.com/legal/privacy",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "Reddit",
+  "job": "ads and analytics",
+  "domains": [
+   "redditstatic.com"
+  ],
+  "words": [
+   "Reddit"
+  ],
+  "ids": [
+   "reddit_ads"
+  ],
+  "page": "https://business.reddithelp.com/s/article/reddit-pixel",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "TikTok",
+  "job": "ads and analytics",
+  "domains": [
+   "tiktok.com"
+  ],
+  "words": [
+   "TikTok",
+   "Tiktok"
+  ],
+  "ids": [
+   "tiktok_analytics"
+  ],
+  "page": "https://ads.tiktok.com/help/article/get-started-pixel",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "Pinterest",
+  "job": "ads and analytics",
+  "domains": [
+   "pinterest.com",
+   "pinimg.com"
+  ],
+  "words": [
+   "Pinterest"
+  ],
+  "ids": [
+   "pinterest"
+  ],
+  "page": "https://developers.pinterest.com/docs/track-conversions/pinterest-tag/",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "Snap",
+  "job": "ads and analytics",
+  "domains": [
+   "snapchat.com"
+  ],
+  "words": [
+   "Snapchat",
+   "Snap Inc",
+   "SnapChat"
+  ],
+  "ids": [
+   "snapchat"
+  ],
+  "page": "https://developers.snap.com/api/marketing-api/Conversions-API/Introduction",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "Stripe",
+  "job": "payments",
+  "domains": [
+   "stripe.com"
+  ],
+  "words": [
+   "Stripe"
+  ],
+  "ids": [
+   "stripe.com"
+  ],
+  "page": "https://docs.stripe.com/security/guide",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "Qualtrics",
+  "job": "ads and analytics",
+  "domains": [
+   "qualtrics.com"
+  ],
+  "words": [
+   "Qualtrics"
+  ],
+  "ids": [
+   "qualtrics"
+  ],
+  "page": "https://www.qualtrics.com/privacy-statement/",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "Outbrain",
+  "job": "ads and analytics",
+  "domains": [
+   "outbrain.com"
+  ],
+  "words": [
+   "Outbrain"
+  ],
+  "ids": [
+   "outbrain"
+  ],
+  "page": "https://www.outbrain.com/privacy/",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "Teads",
+  "job": "ads and analytics",
+  "domains": [
+   "teads.tv"
+  ],
+  "words": [
+   "Teads"
+  ],
+  "ids": [
+   "teads"
+  ],
+  "page": "https://www.teads.com/privacy-policy/",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "Taboola",
+  "job": "ads and analytics",
+  "domains": [
+   "taboola.com"
+  ],
+  "words": [
+   "Taboola"
+  ],
+  "ids": [
+   "taboola"
+  ],
+  "page": "https://www.taboola.com/policies/privacy-policy",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "Index Exchange",
+  "job": "ads and analytics",
+  "domains": [
+   "indexexchange.com"
+  ],
+  "words": [
+   "Index Exchange"
+  ],
+  "ids": [
+   "index_exchange"
+  ],
+  "page": "https://www.indexexchange.com/privacy/",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "Magnite (Rubicon)",
+  "job": "ads and analytics",
+  "domains": [
+   "rubiconproject.com",
+   "magnite.com"
+  ],
+  "words": [
+   "Magnite",
+   "Rubicon"
+  ],
+  "ids": [
+   "rubicon"
+  ],
+  "page": "https://www.magnite.com/legal/platform-privacy-policy/",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "OpenX",
+  "job": "ads and analytics",
+  "domains": [
+   "openx.net",
+   "openx.com"
+  ],
+  "words": [
+   "OpenX",
+   "Openx"
+  ],
+  "ids": [
+   "openx"
+  ],
+  "page": "https://www.openx.com/privacy-center/ad-exchange-privacy-policy/",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "LiveRamp",
+  "job": "ads and analytics",
+  "domains": [
+   "liveramp.com"
+  ],
+  "words": [
+   "LiveRamp",
+   "Liveramp"
+  ],
+  "ids": [
+   "liveramp"
+  ],
+  "page": "https://liveramp.com/privacy/service-privacy-policy/",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "TripleLift",
+  "job": "ads and analytics",
+  "domains": [
+   "triplelift.com"
+  ],
+  "words": [
+   "TripleLift",
+   "Triplelift"
+  ],
+  "ids": [
+   "triplelift"
+  ],
+  "page": "https://triplelift.com/privacy",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "RTB House",
+  "job": "ads and analytics",
+  "domains": [
+   "creativecdn.com"
+  ],
+  "words": [
+   "RTB House"
+  ],
+  "ids": [
+   "rtb_house"
+  ],
+  "page": "https://www.rtbhouse.com/privacy-center/services-privacy-policy",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "Equativ",
+  "job": "ads and analytics",
+  "domains": [
+   "smartadserver.com"
+  ],
+  "words": [
+   "Equativ",
+   "Smart AdServer",
+   "Smart Adserver",
+   "Smartadserver"
+  ],
+  "ids": [
+   "smart_adserver"
+  ],
+  "page": "https://equativ.com/end-users-privacy-policy/",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "Optimizely",
+  "job": "ads and analytics",
+  "domains": [
+   "optimizely.com"
+  ],
+  "words": [
+   "Optimizely"
+  ],
+  "ids": [
+   "optimizely"
+  ],
+  "page": "https://docs.developers.optimizely.com/web-experimentation/docs/content-security-policy",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "Braze",
+  "job": "ads and analytics",
+  "domains": [
+   "braze.com",
+   "appboycdn.com"
+  ],
+  "words": [
+   "Braze",
+   "Appboy"
+  ],
+  "ids": [
+   "braze"
+  ],
+  "page": "https://www.braze.com/docs/developer_guide/platforms/web/content_security_policy",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "Contentsquare",
+  "job": "ads and analytics",
+  "domains": [
+   "contentsquare.net"
+  ],
+  "words": [
+   "Contentsquare",
+   "ContentSquare",
+   "Hotjar"
+  ],
+  "ids": [
+   "contentsquare.net"
+  ],
+  "page": "https://docs.contentsquare.com/en/web/content-security-policy/",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "Quantum Metric",
+  "job": "ads and analytics",
+  "domains": [
+   "quantummetric.com"
+  ],
+  "words": [
+   "Quantum Metric",
+   "QuantumMetric"
+  ],
+  "ids": [
+   "quantum_metric"
+  ],
+  "page": "https://www.quantummetric.com/legal/privacy-policy",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "Amplitude",
+  "job": "ads and analytics",
+  "domains": [
+   "amplitude.com"
+  ],
+  "words": [
+   "Amplitude"
+  ],
+  "ids": [
+   "amplitude"
+  ],
+  "page": "https://amplitude.com/privacy",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "Pendo",
+  "job": "ads and analytics",
+  "domains": [
+   "pendo.io"
+  ],
+  "words": [
+   "Pendo",
+   "pendo.io"
+  ],
+  "ids": [
+   "pendo.io"
+  ],
+  "page": "https://support.pendo.io/hc/en-us/articles/360032209131-Content-Security-Policy-CSP",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "Chartbeat",
+  "job": "ads and analytics",
+  "domains": [
+   "chartbeat.com"
+  ],
+  "words": [
+   "Chartbeat",
+   "ChartBeat"
+  ],
+  "ids": [
+   "chartbeat"
+  ],
+  "page": "https://chartbeat.com/privacy/",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "Comscore",
+  "job": "ads and analytics",
+  "domains": [
+   "scorecardresearch.com"
+  ],
+  "words": [
+   "Comscore",
+   "comScore",
+   "ComScore",
+   "Scorecard Research",
+   "ScorecardResearch"
+  ],
+  "ids": [
+   "scorecard_research_beacon"
+  ],
+  "page": "https://www.scorecardresearch.com/privacy.aspx",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "Automattic (Gravatar)",
+  "job": "site parts",
+  "domains": [
+   "gravatar.com"
+  ],
+  "words": [
+   "Gravatar",
+   "Automattic"
+  ],
+  "ids": [
+   "gravatar"
+  ],
+  "page": "https://automattic.com/privacy/",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "hCaptcha",
+  "job": "site parts",
+  "domains": [
+   "hcaptcha.com"
+  ],
+  "words": [
+   "hCaptcha",
+   "Intuition Machines"
+  ],
+  "ids": [
+   "hcaptcha"
+  ],
+  "page": "https://docs.hcaptcha.com/",
+  "checked": "2026-12-31"
+ },
+ {
+  "owner": "jsDelivr",
+  "job": "site parts",
+  "domains": [
+   "jsdelivr.net"
+  ],
+  "words": [
+   "jsDelivr"
+  ],
+  "ids": [
+   "jsdelivr"
+  ],
+  "page": "https://www.jsdelivr.com/terms/privacy-policy-jsdelivr-net",
+  "checked": "2026-12-31"
+ }
+]

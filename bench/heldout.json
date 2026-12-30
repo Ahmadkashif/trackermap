@@ -1,0 +1,18 @@
+{
+ "what": "Company and policy pairs not used to build the rules. Measured once, before the spelling 'Critéo' was added.",
+ "read_by": "The AI coding assistant that built this project read every contested pair and every match once. No second reader.",
+ "pairs": 5185,
+ "named_in_truth": 208,
+ "tool": {
+  "right": 206,
+  "wrong": 0,
+  "missed": 2
+ },
+ "simple_search": {
+  "right": 167,
+  "wrong": 11,
+  "missed": 41
+ },
+ "mentions_read": 60,
+ "mentions_about_a_job_or_data": 28
+}

@@ -1,0 +1,154 @@
+{
+ "month": "November 2026",
+ "policies": "30 December 2026",
+ "sites": 134,
+ "elsewhere": 94,
+ "ad_sites": 97,
+ "ad_missing": 65,
+ "strict_sites": 24,
+ "strict_missing": 17,
+ "floors": [
+  [
+   0.05,
+   78,
+   107
+  ],
+  [
+   0.1,
+   65,
+   97
+  ],
+  [
+   0.2,
+   55,
+   90
+  ],
+  [
+   0.5,
+   38,
+   70
+  ]
+ ],
+ "companies": [
+  [
+   "Google",
+   87,
+   60
+  ],
+  [
+   "Meta (Facebook)",
+   22,
+   12
+  ],
+  [
+   "Adobe",
+   16,
+   3
+  ],
+  [
+   "Microsoft",
+   14,
+   3
+  ],
+  [
+   "Amazon",
+   11,
+   5
+  ],
+  [
+   "Optimizely",
+   7,
+   1
+  ],
+  [
+   "Reddit",
+   7,
+   1
+  ],
+  [
+   "Braze",
+   6,
+   0
+  ],
+  [
+   "Comscore",
+   6,
+   2
+  ],
+  [
+   "Quantum Metric",
+   6,
+   0
+  ],
+  [
+   "Amplitude",
+   5,
+   0
+  ],
+  [
+   "Magnite (Rubicon)",
+   5,
+   0
+  ],
+  [
+   "Pendo",
+   5,
+   0
+  ],
+  [
+   "Pinterest",
+   5,
+   0
+  ],
+  [
+   "Qualtrics",
+   5,
+   0
+  ],
+  [
+   "The Trade Desk",
+   5,
+   0
+  ]
+ ],
+ "jobs": {
+  "error reports": [
+   0,
+   63
+  ],
+  "site parts": [
+   73,
+   153
+  ],
+  "ads and analytics": [
+   89,
+   249
+  ],
+  "cookie banner": [
+   1,
+   32
+  ],
+  "payments": [
+   6,
+   13
+  ]
+ },
+ "heldout": {
+  "what": "Company and policy pairs not used to build the rules. Measured once, before the spelling 'Crit\u00e9o' was added.",
+  "read_by": "The AI coding assistant that built this project read every contested pair and every match once. No second reader.",
+  "pairs": 5185,
+  "named_in_truth": 208,
+  "tool": {
+   "right": 206,
+   "wrong": 0,
+   "missed": 2
+  },
+  "simple_search": {
+   "right": 167,
+   "wrong": 11,
+   "missed": 41
+  },
+  "mentions_read": 60,
+  "mentions_about_a_job_or_data": 28
+ }
+}
